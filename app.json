@@ -1,7 +1,7 @@
 {
   "expo": {
     "name": "MacroZone",
-    "slug": "MacroZone",
+    "slug": "microzone",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
@@ -37,6 +37,13 @@
     "experiments": {
       "typedRoutes": true,
       "reactCompiler": true
-    }
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "0d199add-8935-4e9e-a041-6e3f76d09017"
+      }
+    },
+    "owner": "lobes-team"
   }
 }
